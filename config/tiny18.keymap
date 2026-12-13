@@ -90,7 +90,7 @@
         };
 
         esc {
-            bindings = <&mt GLOBE ESCAPE>;
+            bindings = <&kp ESCAPE>;
             key-positions = <0 6>;
             layers = <0>;
         };
@@ -206,6 +206,12 @@
         ctrl {
             bindings = <&kp RCTRL>;
             key-positions = <12 13>;
+            layers = <0>;
+        };
+
+        enter {
+            bindings = <&kp ENTER>;
+            key-positions = <13 16>;
             layers = <0>;
         };
     };
