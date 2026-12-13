@@ -136,7 +136,7 @@ combos:
   k: TAB
   l: [default]
 - p: [0, 6]
-  k: {t: ESCAPE, h: GLOBE}
+  k: ESCAPE
   l: [default]
 - p: [5, 4]
   k: \
@@ -194,4 +194,7 @@ combos:
   l: [default]
 - p: [12, 13]
   k: RCTRL
+  l: [default]
+- p: [13, 16]
+  k: ENTER
   l: [default]
