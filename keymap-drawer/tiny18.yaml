@@ -15,11 +15,11 @@ layers:
   - K
   - {t: L, h: RIGHT ALT}
   - {t: ENTER, h: RIGHT SHIFT}
-  - {t: Z, h: '3'}
-  - {t: V, h: '2'}
-  - {t: N, h: '1'}
+  - {t: Z, h: Function}
+  - {t: V, h: default}
+  - {t: N, h: Num_allow}
   - {t: M, h: GLOBE}
-  '1':
+  Num_allow:
   - '7'
   - '8'
   - '9'
@@ -38,26 +38,7 @@ layers:
   - '3'
   - {type: held}
   - {t: BACKSPACE, h: RIGHT ALT}
-  '2':
-  - Ctl+Alt+DELETE
-  - Gui+UP ARROW
-  - {t: ▽, type: trans}
-  - Ctl+Sft+ESCAPE
-  - Gui+Ctl+F4
-  - Ctl+Gui+V
-  - Gui+Sft+S
-  - Gui+LEFT ARROW
-  - Gui+DOWN ARROW
-  - Gui+RIGHT ARROW
-  - Gui+Ctl+LEFT ARROW
-  - Gui+Ctl+D
-  - Gui+Ctl+RIGHT ARROW
-  - Ctl+AltGr+TAB
-  - Ctl+Sft+Gui+B
-  - {type: held}
-  - Sft+Gui+LEFT ARROW
-  - Sft+Gui+RIGHT ARROW
-  '3':
+  Function:
   - F1
   - F2
   - F3
@@ -76,7 +57,7 @@ layers:
   - ESCAPE
   - RIGHT SHIFT
   - RCTRL
-  '4':
+  Bluetooth:
   - '&mkp MB1'
   - '&mmv MOVE_UP'
   - '&mkp MB2'
@@ -95,6 +76,44 @@ layers:
   - '&mkp MB5'
   - {t: BT CLR, type: held}
   - {t: BT, h: '1', type: held}
+  '4':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '5':
+  - W
+  - E
+  - R
+  - U
+  - I
+  - O
+  - A
+  - S
+  - D
+  - G
+  - H
+  - K
+  - L
+  - {t: ENTER, h: RIGHT SHIFT}
+  - Z
+  - V
+  - N
+  - M
 combos:
 - p: [1, 0]
   k: Q
@@ -127,11 +146,11 @@ combos:
   k: DELETE
   l: [default]
 - p: [16, 17]
-  k: {t: BACKSPACE, h: '4'}
+  k: {t: BACKSPACE, h: Bluetooth}
   l: [default]
 - p: [14, 15]
-  k: {t: SPACE, h: '4'}
-  l: [default, '1']
+  k: {t: SPACE, h: Bluetooth}
+  l: [default, Num_allow]
 - p: [6, 7]
   k: TAB
   l: [default]
@@ -152,16 +171,16 @@ combos:
   l: [default]
 - p: [8, 9]
   k: .
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [7, 8]
   k: ','
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [8, 14]
   k: ']'
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [14, 7]
   k: '['
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [1, 2]
   k: '-'
   l: [default]
@@ -179,16 +198,16 @@ combos:
   l: [default]
 - p: [6, 14]
   k: LANGUAGE 2
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [6, 15]
   k: LANGUAGE 1
-  l: [default, '1']
+  l: [default, Num_allow]
 - p: [1, 2]
   k: '0'
-  l: ['1']
+  l: [Num_allow]
 - p: [3, 5]
   k: MUTE
-  l: ['4']
+  l: [Bluetooth]
 - p: [5, 13]
   k: RIGHT GUI
   l: [default]
