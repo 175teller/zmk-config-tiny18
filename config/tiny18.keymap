@@ -12,7 +12,7 @@
 
         q {
             bindings = <&kp Q>;
-            key-positions = <1 0>;
+            key-positions = <1 2>;
             layers = <0>;
         };
 
@@ -36,7 +36,7 @@
 
         x {
             bindings = <&kp X>;
-            key-positions = <9 14>;
+            key-positions = <14 8>;
             layers = <0>;
         };
 
@@ -66,15 +66,15 @@
         };
 
         del {
-            bindings = <&kp DELETE>;
-            key-positions = <17 13>;
-            layers = <0>;
+            bindings = <&mt RCTRL DELETE>;
+            key-positions = <13 12>;
+            layers = <0 1>;
         };
 
         backspace {
             bindings = <&lt 3 BACKSPACE>;
             key-positions = <16 17>;
-            layers = <0>;
+            layers = <0 1>;
         };
 
         space {
@@ -95,28 +95,28 @@
             layers = <0>;
         };
 
-        backslash {
-            bindings = <&kp BACKSLASH>;
+        fn2 {
+            bindings = <&kp F2>;
             key-positions = <5 4>;
             layers = <0>;
         };
 
-        slash {
-            bindings = <&kp SLASH>;
+        fn1 {
+            bindings = <&kp F1>;
             key-positions = <4 3>;
             layers = <0>;
         };
 
-        colon {
-            bindings = <&kp SEMICOLON>;
+        right_bracket {
+            bindings = <&kp RIGHT_BRACKET>;
             key-positions = <11 12>;
-            layers = <0>;
+            layers = <0 1>;
         };
 
-        quote {
-            bindings = <&kp SINGLE_QUOTE>;
+        left_bracket {
+            bindings = <&kp LEFT_BRACKET>;
             key-positions = <10 11>;
-            layers = <0>;
+            layers = <0 1>;
         };
 
         period {
@@ -131,22 +131,10 @@
             layers = <0 1>;
         };
 
-        right {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <8 14>;
-            layers = <0 1>;
-        };
-
-        left {
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <14 7>;
-            layers = <0 1>;
-        };
-
         minus {
             bindings = <&kp MINUS>;
-            key-positions = <1 2>;
-            layers = <0>;
+            key-positions = <1 0>;
+            layers = <0 1>;
         };
 
         equal {
@@ -155,33 +143,15 @@
             layers = <0>;
         };
 
-        grave {
-            bindings = <&kp GRAVE>;
-            key-positions = <12 17>;
-            layers = <0>;
-        };
-
-        function1 {
-            bindings = <&kp F1>;
-            key-positions = <10 16>;
-            layers = <0>;
-        };
-
-        function2 {
-            bindings = <&kp F2>;
-            key-positions = <10 17>;
-            layers = <0>;
-        };
-
         lang2 {
-            bindings = <&kp LANGUAGE_2>;
-            key-positions = <6 14>;
+            bindings = <&mt RIGHT_ALT LANGUAGE_2>;
+            key-positions = <17 13>;
             layers = <0 1>;
         };
 
         lang1 {
             bindings = <&kp LANGUAGE_1>;
-            key-positions = <6 15>;
+            key-positions = <6 14>;
             layers = <0 1>;
         };
 
@@ -193,7 +163,7 @@
 
         mute {
             bindings = <&kp C_MUTE>;
-            key-positions = <3 5>;
+            key-positions = <14 15>;
             layers = <3>;
         };
 
@@ -203,16 +173,52 @@
             layers = <0>;
         };
 
-        ctrl {
-            bindings = <&kp RCTRL>;
-            key-positions = <12 13>;
-            layers = <0>;
+        mb4 {
+            bindings = <&mkp MB4>;
+            key-positions = <0 7>;
+            layers = <3>;
         };
 
-        enter {
-            bindings = <&kp ENTER>;
-            key-positions = <13 16>;
-            layers = <0>;
+        mb5 {
+            bindings = <&mkp MB5>;
+            key-positions = <2 9>;
+            layers = <3>;
+        };
+
+        move_left_window {
+            bindings = <&kp RS(RG(LEFT_ARROW))>;
+            key-positions = <3 4>;
+            layers = <3>;
+        };
+
+        move_right_window {
+            bindings = <&kp RG(RS(RIGHT_ARROW))>;
+            key-positions = <4 5>;
+            layers = <3>;
+        };
+
+        create_virtual_desktop {
+            bindings = <&kp RC(RG(D))>;
+            key-positions = <4 11>;
+            layers = <3>;
+        };
+
+        left_virtual_desktop {
+            bindings = <&kp RC(RG(LEFT_ARROW))>;
+            key-positions = <10 11>;
+            layers = <3>;
+        };
+
+        right_virtual_desktop {
+            bindings = <&kp RG(RC(RIGHT_ARROW))>;
+            key-positions = <11 12>;
+            layers = <3>;
+        };
+
+        delete_virtual_desktop {
+            bindings = <&kp RC(RG(F4))>;
+            key-positions = <5 12>;
+            layers = <3>;
         };
     };
 
@@ -226,37 +232,31 @@
 
         default_layer {
             bindings = <
-&kp W  &kp E  &kp R  &kp U  &kp I  &kp O  &mt LCTRL A  &mt LEFT_SHIFT S  &mt LEFT_ALT D  &mt LEFT_GUI G  &kp H  &kp K  &mt RIGHT_ALT L  &mt RIGHT_SHIFT ENTER  &lt 2 Z  &lt 0 V  &lt 1 N  &mt GLOBE M
+&kp W  &kp E  &kp R  &kp U  &kp I  &kp O  &kp A  &kp S  &kp D  &kp G  &kp H  &kp K  &kp L  &mt RIGHT_SHIFT ENTER  &lt 2 Z  &lt 1 V  &lt 1 N  &lt 2 M
             >;
         };
 
         Num_allow {
             bindings = <
-&kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &mt RCTRL HOME  &kp UP_ARROW  &mt RIGHT_GUI END  &kp NUMBER_1  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &mt RIGHT_SHIFT ENTER  &kp NUMBER_2  &kp NUMBER_3  &trans  &mt RIGHT_ALT BACKSPACE
+&kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp BACKSLASH  &kp UP_ARROW  &kp SINGLE_QUOTE  &kp NUMBER_1  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &mt RIGHT_SHIFT ENTER  &kp NUMBER_2  &kp NUMBER_3  &kp GRAVE  &kp SEMICOLON
             >;
         };
 
         Function {
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp LEFT_ALT  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &kp F12  &kp GLOBE  &trans  &kp ESCAPE  &kp RIGHT_SHIFT  &kp RCTRL
+&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp ESCAPE  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &kp F12  &kp RIGHT_SHIFT  &kp LEFT_ALT  &kp LCTRL  &kp TAB  &kp RIGHT_ALT
             >;
         };
 
-        Bluetooth {
+        Mouse_Bluetooth_WinShortcut {
             bindings = <
-&mkp MB1  &mmv MOVE_UP  &mkp MB2  &kp C_VOLUME_UP  &msc SCRL_UP  &kp C_VOLUME_DOWN  &kp LEFT_SHIFT  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &bt BT_SEL 4  &mkp MB4  &mkp MB5  &bt BT_CLR  &bt BT_SEL 1
+&mkp MB1  &mmv MOVE_UP  &mkp MB2  &kp RC(TAB)  &kp RC(RA(TAB))  &kp RC(RS(TAB))  &kp LG(LS(S))  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RC(RA(DELETE))  &kp RC(L)  &kp RC(RS(RG(B)))  &bt BT_SEL 4  &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &bt BT_CLR  &bt BT_SEL 1
             >;
         };
 
-        layer_4 {
+        Game_NBA2K {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-
-        layer_5 {
-            bindings = <
-&kp W  &kp E  &kp R  &kp U  &kp I  &kp O  &kp A  &kp S  &kp D  &kp G  &kp H  &kp K  &kp L  &mt RIGHT_SHIFT ENTER  &kp Z  &kp V  &kp N  &kp M
             >;
         };
     };
