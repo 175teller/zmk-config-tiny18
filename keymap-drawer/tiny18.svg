@@ -332,6 +332,14 @@ path.combo {
 <tspan x="600" dy="-0.6em">RIGHT</tspan><tspan x="600" dy="1.2em">GUI</tspan>
 </text>
 </g>
+<g class="combo combopos-26">
+<path d="M330,30 l-100,0" class="combo"/>
+<path d="M330,30 l100,0" class="combo"/>
+<rect rx="6" ry="6" x="316" y="17" width="28" height="26" class="combo"/>
+<a href="#Game_NBA2K">
+<text x="330" y="30" class="combo tap layer-activator"><tspan style="font-size: 70%">Game_NBA2K</tspan></text>
+</a><text x="330" y="41" class="combo hold">toggle</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 236)" class="layer-Num_allow">
@@ -756,6 +764,7 @@ path.combo {
 </g>
 <g transform="translate(30, 135)" class="key keypos-6">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
+<text x="0" y="0" class="key tap">ESCAPE</text>
 </g>
 <g transform="translate(90, 90)" class="key keypos-7">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -806,6 +815,14 @@ path.combo {
 <g transform="translate(480, 150)" class="key keypos-17">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">.</text>
+</g>
+<g class="combo combopos-0">
+<path d="M330,30 l-100,0" class="combo"/>
+<path d="M330,30 l100,0" class="combo"/>
+<rect rx="6" ry="6" x="316" y="17" width="28" height="26" class="combo"/>
+<a href="#Game_NBA2K">
+<text x="330" y="30" class="combo tap layer-activator"><tspan style="font-size: 70%">Game_NBA2K</tspan></text>
+</a><text x="330" y="41" class="combo hold">toggle</text>
 </g>
 </g>
 </g>

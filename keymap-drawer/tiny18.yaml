@@ -76,7 +76,7 @@ layers:
   - VOLUME DOWN
   - {t: BT CLR, type: held}
   - {t: BT, h: '1', type: held}
-  Game_NBA2K: ['4', '5', '', '', UP ARROW, '', '', '1', '2', '3', LEFT ARROW, DOWN ARROW, RIGHT ARROW, ENTER, '[', ']', ',', .]
+  Game_NBA2K: ['4', '5', '', '', UP ARROW, '', ESCAPE, '1', '2', '3', LEFT ARROW, DOWN ARROW, RIGHT ARROW, ENTER, '[', ']', ',', .]
 combos:
 - p: [1, 2]
   k: Q
@@ -186,3 +186,6 @@ combos:
 - p: [5, 12]
   k: Ctl+Gui+F4
   l: [Mouse_Bluetooth_WinShortcut]
+- p: [2, 3]
+  k: {t: Game_NBA2K, h: toggle}
+  l: [default, Game_NBA2K]
