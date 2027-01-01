@@ -261,8 +261,10 @@
 
         Game_NBA2K {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
+        &kp N4          &kp N5          &none           &none           &kp UP_ARROW    &none
+        &none           &kp N1          &kp N2          &kp N3          &kp LEFT_ARROW  &kp DOWN_ARROW
+        &kp RIGHT_ARROW &kp ENTER       &kp LEFT_BRACKET &kp RIGHT_BRACKET &kp COMMA    &kp DOT
+    >;
         };
     };
 };
