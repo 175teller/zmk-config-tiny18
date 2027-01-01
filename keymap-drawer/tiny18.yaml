@@ -76,25 +76,7 @@ layers:
   - VOLUME DOWN
   - {t: BT CLR, type: held}
   - {t: BT, h: '1', type: held}
-  Game_NBA2K:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  Game_NBA2K: ['4', '5', '', '', UP ARROW, '', '', '1', '2', '3', LEFT ARROW, DOWN ARROW, RIGHT ARROW, ENTER, '[', ']', ',', .]
 combos:
 - p: [1, 2]
   k: Q
