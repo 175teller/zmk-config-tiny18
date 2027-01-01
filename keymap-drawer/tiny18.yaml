@@ -162,6 +162,9 @@ combos:
 - p: [11, 17]
   k: '='
   l: [default]
+- p: [10, 16]
+  k: /
+  l: [default, Num_allow]
 - p: [17, 13]
   k: {t: LANGUAGE 2, h: RIGHT ALT}
   l: [default, Num_allow]
