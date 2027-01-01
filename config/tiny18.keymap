@@ -226,6 +226,11 @@
             key-positions = <5 12>;
             layers = <3>;
         };
+        tog_game {
+            bindings = <&tog 4>;
+            key-positions = <2 3>;
+            layers = <0 4>;
+        };
     };
 
     macros {
@@ -262,7 +267,7 @@
         Game_NBA2K {
             bindings = <
         &kp N4          &kp N5          &none           &none           &kp UP_ARROW    &none
-        &none           &kp N1          &kp N2          &kp N3          &kp LEFT_ARROW  &kp DOWN_ARROW
+        &kp ESCAPE      &kp N1          &kp N2          &kp N3          &kp LEFT_ARROW  &kp DOWN_ARROW
         &kp RIGHT_ARROW &kp ENTER       &kp LEFT_BRACKET &kp RIGHT_BRACKET &kp COMMA    &kp DOT
     >;
         };
