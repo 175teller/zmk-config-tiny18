@@ -161,7 +161,7 @@ combos:
   l: [default, Num_allow]
 - p: [11, 17]
   k: '='
-  l: [default]
+  l: [default, Num_allow]
 - p: [10, 16]
   k: /
   l: [default, Num_allow]
