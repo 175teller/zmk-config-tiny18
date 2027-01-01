@@ -142,7 +142,13 @@
             key-positions = <11 17>;
             layers = <0>;
         };
-
+        
+        slash {
+            bindings = <&kp SLASH>;
+            key-positions = <10 16>;
+            layers = <0 1>;
+        };
+        
         lang2 {
             bindings = <&mt RIGHT_ALT LANGUAGE_2>;
             key-positions = <17 13>;
