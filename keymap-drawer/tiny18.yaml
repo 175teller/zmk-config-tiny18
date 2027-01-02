@@ -148,10 +148,10 @@ combos:
   k: /
   l: [default, Num_allow]
 - p: [17, 13]
-  k: {t: LANGUAGE 2, h: RIGHT ALT}
+  k: {t: LANGUAGE 1, h: RIGHT ALT}
   l: [default, Num_allow]
 - p: [6, 14]
-  k: LANGUAGE 1
+  k: LANGUAGE 2
   l: [default, Num_allow]
 - p: [1, 2]
   k: '0'
