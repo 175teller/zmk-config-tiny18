@@ -176,7 +176,7 @@
         gui {
             bindings = <&kp RIGHT_GUI>;
             key-positions = <5 13>;
-            layers = <0>;
+            layers = <0 1>;
         };
 
         mb4 {
@@ -188,18 +188,6 @@
         mb5 {
             bindings = <&mkp MB5>;
             key-positions = <2 9>;
-            layers = <3>;
-        };
-
-        move_left_window {
-            bindings = <&kp RS(RG(LEFT_ARROW))>;
-            key-positions = <3 4>;
-            layers = <3>;
-        };
-
-        move_right_window {
-            bindings = <&kp RG(RS(RIGHT_ARROW))>;
-            key-positions = <4 5>;
             layers = <3>;
         };
 
@@ -260,7 +248,7 @@
 
         Mouse_Bluetooth_WinShortcut {
             bindings = <
-&mkp MB1  &mmv MOVE_UP  &mkp MB2  &kp RC(TAB)  &kp RC(RA(TAB))  &kp RC(RS(TAB))  &kp LG(LS(S))  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RC(RA(DELETE))  &kp RC(L)  &kp RC(RS(RG(B)))  &bt BT_SEL 4  &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &bt BT_CLR  &bt BT_SEL 1
+&mkp MB1  &mmv MOVE_UP  &mkp MB2  &kp RS(RG(LEFT_ARROW))  &kp RC(RA(TAB))  &kp RG(RS(RIGHT_ARROW))  &kp LG(LS(S))  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RC(RA(DELETE))  &kp RC(L)  &kp RC(RS(RG(B)))  &bt BT_SEL 4  &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &bt BT_CLR  &bt BT_SEL 1
             >;
         };
 
