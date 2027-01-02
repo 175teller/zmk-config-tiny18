@@ -61,9 +61,9 @@ layers:
   - '&mkp MB1'
   - '&mmv MOVE_UP'
   - '&mkp MB2'
-  - Ctl+TAB
+  - Sft+Gui+LEFT ARROW
   - Ctl+AltGr+TAB
-  - Ctl+Sft+TAB
+  - Gui+Sft+RIGHT ARROW
   - Gui+Sft+S
   - '&mmv MOVE_LEFT'
   - '&mmv MOVE_DOWN'
@@ -161,18 +161,12 @@ combos:
   l: [Mouse_Bluetooth_WinShortcut]
 - p: [5, 13]
   k: RIGHT GUI
-  l: [default]
+  l: [default, Num_allow]
 - p: [0, 7]
   k: '&mkp MB4'
   l: [Mouse_Bluetooth_WinShortcut]
 - p: [2, 9]
   k: '&mkp MB5'
-  l: [Mouse_Bluetooth_WinShortcut]
-- p: [3, 4]
-  k: Sft+Gui+LEFT ARROW
-  l: [Mouse_Bluetooth_WinShortcut]
-- p: [4, 5]
-  k: Gui+Sft+RIGHT ARROW
   l: [Mouse_Bluetooth_WinShortcut]
 - p: [4, 11]
   k: Ctl+Gui+D

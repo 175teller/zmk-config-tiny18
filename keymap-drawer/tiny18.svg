@@ -492,6 +492,14 @@ path.combo {
 <rect rx="6" ry="6" x="166" y="17" width="28" height="26" class="combo"/>
 <text x="180" y="30" class="combo tap">0</text>
 </g>
+<g class="combo combopos-13">
+<path d="M600,82 l-20,-35" class="combo"/>
+<path d="M600,82 l20,35" class="combo"/>
+<rect rx="6" ry="6" x="586" y="70" width="28" height="26" class="combo"/>
+<text x="600" y="82" class="combo tap">
+<tspan x="600" dy="-0.6em">RIGHT</tspan><tspan x="600" dy="1.2em">GUI</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 472)" class="layer-Function">
@@ -600,7 +608,9 @@ path.combo {
 </g>
 <g transform="translate(450, 30)" class="key keypos-3">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Ctl+TAB</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">Sft+Gui</tspan><tspan x="0" dy="1.2em">+LEFT</tspan><tspan x="0" dy="1.2em">ARROW</tspan>
+</text>
 </g>
 <g transform="translate(510, 30)" class="key keypos-4">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -611,7 +621,7 @@ path.combo {
 <g transform="translate(570, 30)" class="key keypos-5">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">Ctl+Sft</tspan><tspan x="0" dy="1.2em">+TAB</tspan>
+<tspan x="0" dy="-1.2em">Gui+Sft</tspan><tspan x="0" dy="1.2em">+RIGHT</tspan><tspan x="0" dy="1.2em">ARROW</tspan>
 </text>
 </g>
 <g transform="translate(30, 135)" class="key keypos-6">
@@ -699,36 +709,24 @@ path.combo {
 </text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="466" y="17" width="28" height="26" class="combo"/>
-<text x="480" y="30" class="combo tap">
-<tspan x="480" dy="-0.6em" style="font-size: 64%">Sft+Gui+LE…</tspan><tspan x="480" dy="1.2em" style="font-size: 64%">ARROW</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
-<rect rx="6" ry="6" x="526" y="17" width="28" height="26" class="combo"/>
-<text x="540" y="30" class="combo tap">
-<tspan x="540" dy="-0.6em" style="font-size: 64%">Gui+Sft+RI…</tspan><tspan x="540" dy="1.2em" style="font-size: 64%">ARROW</tspan>
-</text>
-</g>
-<g class="combo combopos-5">
 <rect rx="6" ry="6" x="496" y="47" width="28" height="26" class="combo"/>
 <text x="510" y="60" class="combo tap">
 <tspan x="510" dy="-0.6em">Ctl+Gui</tspan><tspan x="510" dy="1.2em">+D</tspan>
 </text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="466" y="77" width="28" height="26" class="combo"/>
 <text x="480" y="90" class="combo tap">
 <tspan x="480" dy="-0.6em" style="font-size: 64%">Ctl+Gui+LE…</tspan><tspan x="480" dy="1.2em" style="font-size: 64%">ARROW</tspan>
 </text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="526" y="77" width="28" height="26" class="combo"/>
 <text x="540" y="90" class="combo tap">
 <tspan x="540" dy="-0.6em" style="font-size: 64%">Gui+Ctl+RI…</tspan><tspan x="540" dy="1.2em" style="font-size: 64%">ARROW</tspan>
 </text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="556" y="47" width="28" height="26" class="combo"/>
 <text x="570" y="60" class="combo tap">
 <tspan x="570" dy="-0.6em">Ctl+Gui</tspan><tspan x="570" dy="1.2em">+F4</tspan>
